@@ -1,4 +1,4 @@
-import {
+﻿import {
   FacebookLogoIcon,
   InstagramLogoIcon,
   LinkedinLogoIcon,
@@ -14,9 +14,15 @@ function Footer() {
         <p className="text-lg">Acesse nossas redes sociais</p>
 
         <div className="flex gap-2">
-          <InstagramLogoIcon size={48} weight="bold" />
-          <LinkedinLogoIcon size={48} weight="bold" />
-          <FacebookLogoIcon size={48} weight="bold" />
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+            <InstagramLogoIcon size={48} weight="bold" />
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+            <LinkedinLogoIcon size={48} weight="bold" />
+          </a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noreferrer">
+            <FacebookLogoIcon size={48} weight="bold" />
+          </a>
         </div>
 
         <p>Blog Pessoal | Copyright: {data}</p>

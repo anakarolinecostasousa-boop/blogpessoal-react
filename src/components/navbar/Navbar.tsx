@@ -1,19 +1,23 @@
+﻿import { Link } from 'react-router-dom'
+
 function Navbar() {
   return (
     <nav className="w-full bg-indigo-900 py-4 text-white">
       <div className="container mx-auto flex flex-col items-center justify-between gap-4 px-8 text-lg sm:flex-row">
-        <span className="font-bold">Blog Pessoal</span>
+        <Link to="/home" className="text-2xl font-bold hover:underline">
+          Blog Pessoal
+        </Link>
 
-        <div className="flex gap-4">
-          <a href="#" className="hover:underline">
+        <div className="flex flex-wrap justify-center gap-4">
+          <Link to="/home" className="hover:underline">
             Home
-          </a>
-          <a href="#" className="hover:underline">
-            Postagens
-          </a>
-          <a href="#" className="hover:underline">
-            Temas
-          </a>
+          </Link>
+          <Link to="/login" className="hover:underline">
+            Login
+          </Link>
+          <Link to="/cadastro" className="hover:underline">
+            Cadastro
+          </Link>
         </div>
       </div>
     </nav>
