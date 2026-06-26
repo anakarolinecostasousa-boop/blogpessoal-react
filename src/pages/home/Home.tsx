@@ -8,123 +8,46 @@ function Home() {
   }
 
   return (
-    <>
-      <main
-        style={{
-          minHeight: '100vh',
-          backgroundColor: '#f5f5f5',
-          fontFamily: 'Arial, Helvetica, sans-serif',
-          color: '#1f2937',
-        }}
-      >
-        <section
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            gap: '48px',
-            minHeight: '100vh',
-            padding: '32px',
-            flexWrap: 'wrap',
-            backgroundColor: '#fff7ed',
-          }}
-        >
-          <div
-            style={{
-              width: 'min(100%, 560px)',
-              display: 'flex',
-              flexDirection: 'column',
-              gap: '24px',
-            }}
-          >
-            <h1
-              style={{
-                margin: 0,
-                fontSize: '48px',
-                lineHeight: 1.1,
-                color: '#7c2d12',
-              }}
-            >
-              Blog Pessoal
-            </h1>
+    <main className="grow bg-orange-50 text-slate-800">
+      <section className="container mx-auto grid min-h-[calc(100vh-152px)] grid-cols-1 items-center gap-10 px-6 py-10 md:grid-cols-2">
+        <div className="flex flex-col gap-6">
+          <h1 className="text-5xl font-bold text-orange-900">Blog Pessoal</h1>
 
-            <p
-              style={{
-                margin: 0,
-                fontSize: '22px',
-                lineHeight: 1.5,
-              }}
-            >
-              Compartilhe suas ideias, leia novas histórias e acompanhe as
-              postagens da comunidade.
-            </p>
+          <p className="text-xl leading-relaxed">
+            Compartilhe suas ideias, leia novas histórias e acompanhe as
+            postagens da comunidade.
+          </p>
 
-            <p
-              style={{
-                margin: 0,
-                padding: '16px 20px',
-                borderLeft: '5px solid #ea580c',
-                backgroundColor: '#ffffff',
-                fontSize: '18px',
-              }}
-            >
-              {mensagem}
-            </p>
+          <p className="border-l-4 border-orange-600 bg-white px-4 py-3 text-lg shadow-sm">
+            {mensagem}
+          </p>
 
-            <div
-              style={{
-                display: 'flex',
-                gap: '16px',
-                flexWrap: 'wrap',
-              }}
+          <div className="flex flex-wrap gap-4">
+            <button
+              type="button"
+              onClick={exibirMensagem}
+              className="rounded bg-orange-600 px-5 py-3 font-bold text-white transition-colors hover:bg-orange-700"
             >
-              <button
-                type="button"
-                onClick={exibirMensagem}
-                style={{
-                  border: 'none',
-                  borderRadius: '8px',
-                  padding: '14px 22px',
-                  backgroundColor: '#ea580c',
-                  color: '#ffffff',
-                  fontSize: '16px',
-                  fontWeight: 700,
-                  cursor: 'pointer',
-                }}
-              >
-                Nova postagem
-              </button>
+              Nova postagem
+            </button>
 
-              <button
-                type="button"
-                onClick={() => setMensagem('As postagens aparecerão aqui em breve.')}
-                style={{
-                  border: '2px solid #ea580c',
-                  borderRadius: '8px',
-                  padding: '12px 20px',
-                  backgroundColor: 'transparent',
-                  color: '#9a3412',
-                  fontSize: '16px',
-                  fontWeight: 700,
-                  cursor: 'pointer',
-                }}
-              >
-                Ver postagens
-              </button>
-            </div>
+            <button
+              type="button"
+              onClick={() => setMensagem('As postagens aparecerão aqui em breve.')}
+              className="rounded border-2 border-orange-600 px-5 py-3 font-bold text-orange-800 transition-colors hover:bg-orange-100"
+            >
+              Ver postagens
+            </button>
           </div>
+        </div>
 
-          <img
-            src="https://i.imgur.com/fyfri1v.png"
-            alt="Pessoa lendo e escrevendo em um blog"
-            style={{
-              width: 'min(100%, 420px)',
-              height: 'auto',
-            }}
-          />
-        </section>
-      </main>
-    </>
+        <img
+          src="https://i.imgur.com/fyfri1v.png"
+          alt="Pessoa lendo e escrevendo em um blog"
+          className="mx-auto w-full max-w-md"
+        />
+      </section>
+    </main>
   )
 }
 
